@@ -170,18 +170,3 @@ This project demonstrates practical experience in data cleaning and preprocessin
 
 It provides an understanding of how data analytics and statistical techniques can be applied to consumer lending data to study loan default patterns.
 
-## Future Improvements
-
-- Develop machine learning models for loan default prediction.
-- Compare different classification algorithms.
-- Evaluate models using precision, recall, F1-score, and ROC-AUC.
-- Build an interactive risk analytics dashboard.
-- Implement explainable AI techniques for model interpretation.
-
-## Disclaimer
-
-This project is developed for educational and analytical purposes. The findings should not be used as the sole basis for real-world credit approval decisions.
-
-## Author
-
-**Your Name**
